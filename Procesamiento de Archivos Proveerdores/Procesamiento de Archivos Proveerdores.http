@@ -1,0 +1,6 @@
+@Procesamiento_de_Archivos_Proveerdores_HostAddress = http://localhost:5010
+
+GET {{Procesamiento_de_Archivos_Proveerdores_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

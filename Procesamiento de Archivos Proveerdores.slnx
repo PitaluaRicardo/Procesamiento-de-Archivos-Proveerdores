@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" Id="92ac60ea-ec0d-4c42-9840-5c54f2160613" />
+  <Project Path="DAL/DAL.csproj" Id="4a015057-7d5f-4111-acfc-829aa7833f3f" />
+  <Project Path="EL/EL.csproj" Id="f44489c7-7816-4c32-a2b6-0f3437fd0d1a" />
+  <Project Path="Procesamiento de Archivos Proveerdores/Procesamiento de Archivos Proveerdores.csproj" />
+</Solution>
